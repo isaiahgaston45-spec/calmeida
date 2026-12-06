@@ -1,0 +1,7 @@
+# Local operating-system and editor files
+.DS_Store
+.vscode/
+
+# Personal or unused media files; add only approved web assets to the site repo
+*.pdf
+*.mov

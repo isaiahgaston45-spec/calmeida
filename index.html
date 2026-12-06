@@ -1,0 +1,423 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CALmeida Auto Detailing | West Hartford, CT</title>
+  <meta name="description" content="CALmeida Auto Detailing offers interior and exterior car detailing in West Hartford, Connecticut. Request a quote today.">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* 1. BASIC SETTINGS */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --black: #0b0b0b;
+      --dark: #151515;
+      --gold: #d4af67;
+      --white: #f5f5f5;
+      --gray: #b7b7b7;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--black);
+      color: var(--white);
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* 2. NAVIGATION */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      border-bottom: 1px solid #292929;
+    }
+
+    .logo {
+      color: var(--gold);
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 4px;
+    }
+
+    .logo span {
+      display: block;
+      font-size: 10px;
+      letter-spacing: 3px;
+      color: white;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    /* 3. BUTTONS */
+    .button {
+      display: inline-block;
+      background: var(--gold);
+      color: #111;
+      padding: 13px 22px;
+      border-radius: 4px;
+      font-weight: bold;
+      border: 1px solid var(--gold);
+      transition: 0.2s;
+    }
+
+    .button:hover {
+      background: transparent;
+      color: var(--gold);
+    }
+
+    .button-outline {
+      background: transparent;
+      color: var(--gold);
+    }
+
+    /* 4. HERO SECTION */
+    .hero {
+      min-height: 560px;
+      display: flex;
+      align-items: center;
+      padding: 80px 8%;
+      background:
+        linear-gradient(90deg, #090909 5%, #090909dd 45%, #09090944),
+        url("images/cal-detail.jpg")
+        center / cover;
+    }
+
+    .hero-content {
+      max-width: 620px;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.05;
+      margin: 18px 0;
+    }
+
+    h1 span,
+    .gold {
+      color: var(--gold);
+    }
+
+    .hero p {
+      color: #d0d0d0;
+      max-width: 480px;
+      margin-bottom: 26px;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* 5. GENERAL SECTIONS */
+    section {
+      padding: 75px 8%;
+      scroll-margin-top: 20px;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 40px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(28px, 4vw, 42px);
+      margin: 10px 0;
+    }
+
+    .section-heading p {
+      color: var(--gray);
+    }
+
+    /* 6. SERVICES */
+    .services {
+      background: #111;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      padding: 28px;
+      border: 1px solid #353535;
+      border-radius: 8px;
+      background: var(--dark);
+    }
+
+    .service-card:hover {
+      border-color: var(--gold);
+    }
+
+    .service-card .number {
+      color: var(--gold);
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+
+    .service-card h3 {
+      margin: 12px 0;
+      font-size: 21px;
+    }
+
+    .service-card p {
+      color: var(--gray);
+      margin-bottom: 16px;
+    }
+
+    /* 8. CONTACT */
+    .contact {
+      background: #151515;
+      text-align: center;
+    }
+
+    .contact p {
+      color: var(--gray);
+      margin: 12px auto 24px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: var(--gray);
+      font-size: 13px;
+      border-top: 1px solid #292929;
+    }
+
+    /* 9. MOBILE RESPONSIVE DESIGN */
+    @media (max-width: 750px) {
+      header {
+        padding: 16px 5%;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+
+      nav {
+        gap: 14px;
+        flex-wrap: wrap;
+        font-size: 13px;
+      }
+
+      .hero {
+        padding: 70px 6%;
+        min-height: 520px;
+        background-position: 60% center;
+      }
+
+      section {
+        padding: 60px 6%;
+      }
+
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <a href="#" class="logo">
+      CALmeida
+      <span>AUTO DETAILING</span>
+    </a>
+
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">West Hartford, Connecticut</div>
+
+        <h1>
+          YOUR CAR.<br>
+          <span>REFINED.</span>
+        </h1>
+
+        <p>
+          Premium auto detailing with attention to every detail.
+          Give your vehicle the clean, fresh finish it deserves.
+        </p>
+
+        <div class="button-row">
+      <a class="button button-outline" href="#booking">BOOK YOUR DETAIL</a>
+          <a class="button button-outline" href="#services">
+            EXPLORE SERVICES
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <div class="section-heading">
+        <div class="eyebrow">What We Do</div>
+        <h2>Detailing Services</h2>
+        <p>
+          Choose a service that fits your vehicle.
+          Contact us for availability and a personalized quote.
+        </p>
+      </div>
+
+      <div class="card-grid">
+
+        <article class="service-card">
+          <div class="number">01 / INTERIOR</div>
+          <h3>Interior Detailing</h3>
+          <p>
+            Refresh your vehicle's cabin with a thorough
+            interior cleaning focused on the details.
+          </p>
+          <a class="gold" href="#contact">Request a quote →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="number">02 / EXTERIOR</div>
+          <h3>Exterior Detailing</h3>
+          <p>
+            Give your vehicle a clean exterior with careful
+            washing and attention to its finish.
+          </p>
+          <a class="gold" href="#contact">Request a quote →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="number">03 / COMPLETE</div>
+          <h3>Full Detail</h3>
+          <p>
+            Bring interior and exterior care together
+            in one comprehensive detailing service.
+          </p>
+          <a class="gold" href="#contact">Request a quote →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <div class="section-heading">
+        <div class="eyebrow">The Finish Matters</div>
+        <h2>Our Gallery</h2>
+        <p>
+          A look at the quality and care behind every detail.
+        </p>
+      </div>
+
+      <div class="gallery-slideshow" aria-label="Detailing photo slideshow">
+        <button class="slide-button" id="previous-slide" type="button" aria-label="Previous photo">‹</button>
+        <figure class="slide">
+          <img id="gallery-image" src="images/IMG_0204 (1).jpeg" alt="Jeep front interior">
+          <figcaption id="gallery-caption">Jeep interior — front view</figcaption>
+        </figure>
+        <button class="slide-button" id="next-slide" type="button" aria-label="Next photo">›</button>
+      </div>
+      <p class="slide-count" id="slide-count" aria-live="polite">Photo 1 of 5</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="eyebrow">Ready for a clean ride?</div>
+      <h2>Bring back that showroom feeling.</h2>
+      <h3>Request an appointment today</h3>
+      <p>
+        Tell us about your vehicle and the service you need. We’ll contact you to discuss pricing and availability.
+      </p>
+
+      <form class="booking-form" id="booking"
+            action="https://formspree.io/f/mpppaony" method="POST">
+        <label for="customer-name">Your name</label>
+        <input type="text" id="customer-name" name="name" placeholder="Enter your name" required>
+
+        <label for="customer-contact">Email or phone number</label>
+        <input type="text" id="customer-contact" name="contact" placeholder="How can we reach you?" required>
+
+        <label for="car">Vehicle year, make and model</label>
+        <input type="text" id="car" name="vehicle" placeholder="e.g. 2022 BMW 330i" required>
+
+        <label for="service">What service do you need?</label>
+        <select id="service" name="service" required>
+          <option value="">Choose a service</option>
+          <option value="Interior">Interior detailing</option>
+          <option value="Exterior">Exterior detailing</option>
+          <option value="Full detail">Full detail</option>
+          <option value="Other">Other / not sure</option>
+        </select>
+
+        <label for="condition">Describe your car's condition</label>
+        <textarea id="condition" name="condition" placeholder="For example: pet hair, stains, or dirty wheels" rows="4"></textarea>
+
+        <label for="date">Preferred appointment date</label>
+        <input type="date" id="date" name="preferred_date">
+
+        <button class="button" type="submit">REQUEST A DETAIL</button>
+      </form>
+
+      <div class="button-row contact-buttons">
+        <a class="button" href="tel:+18604639373">CALL CAL</a>
+        <a class="button button-outline" href="sms:+18604639373?body=Hi%20CAL%20Auto%20Detailing%2C%20I%27d%20like%20a%20quote.">TEXT TO BOOK</a>
+      </div>
+
+      <p class="service-area">West Hartford, CT · Serving surrounding Connecticut areas</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      © <span id="year"></span> CALmeida Auto Detailing.
+      All rights reserved.
+    </p>
+    <p>West Hartford, Connecticut</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

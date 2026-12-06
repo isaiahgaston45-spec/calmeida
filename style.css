@@ -1,0 +1,111 @@
+/* Styles for the booking form and photo slideshow. */
+.booking-form {
+  max-width: 560px;
+  margin: 30px auto 0;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.booking-form label {
+  color: var(--gold);
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #555;
+  border-radius: 4px;
+  background: #0b0b0b;
+  color: var(--white);
+  font: inherit;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus,
+.slide-button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.booking-form button {
+  margin-top: 14px;
+  cursor: pointer;
+}
+
+.gallery-slideshow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.slide {
+  width: min(100%, 680px);
+  text-align: center;
+}
+
+.slide img {
+  display: block;
+  width: 100%;
+  height: min(60vh, 520px);
+  object-fit: contain;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background: #111;
+}
+
+.slide figcaption {
+  color: var(--gray);
+  margin-top: 10px;
+}
+
+.slide-button {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--gold);
+  font-size: 32px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.slide-button:hover {
+  background: var(--gold);
+  color: #111;
+}
+
+.slide-count,
+.service-area {
+  color: var(--gray);
+  text-align: center;
+  margin-top: 16px;
+}
+
+.contact-buttons {
+  justify-content: center;
+  margin-top: 28px;
+}
+
+@media (max-width: 520px) {
+  .gallery-slideshow {
+    gap: 8px;
+  }
+
+  .slide-button {
+    flex-basis: 40px;
+    width: 40px;
+    height: 40px;
+  }
+}
